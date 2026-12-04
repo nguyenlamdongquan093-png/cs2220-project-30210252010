@@ -2,7 +2,7 @@
 
 **Student:** Nguyễn Lâm Đông Quân  
 **Student ID:** 30210252010  
-**Course:** CS 2220 — Numerical Methods in Computing (TROY-CS 2220 A)
+**Course:** CS 2220 - Numerical Methods in Computing (TROY-CS 2220 A)
 
 ## Overview
 This repository implements a custom OOP numerical motion-planning and kinematics engine in Python/NumPy for a 3-link planar industrial robotic arm ($L_1 = 0.85\text{ m}, L_2 = 0.65\text{ m}, L_3 = 0.30\text{ m}$), covering:
