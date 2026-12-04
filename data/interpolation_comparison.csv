@@ -1,0 +1,4 @@
+Method,Max_Error_m,RMS_Error_m,Obstacle_Collision_Pts
+Uniform Polynomial (deg 11),0.03504433430032727,0.007608256142695403,0
+Chebyshev Polynomial (deg 11),0.002566731479801512,0.0010228032284216708,0
+Natural Cubic Spline,0.0,0.0,0
